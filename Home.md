@@ -12,3 +12,9 @@ This week, knowing that html isn't like CSS where you make things pretty, I real
 When I first tried to copy my wiggle text directly, it would just be a block of "wiggle wiggle wiggle", but then I found a function called "preformatted text" or "pre"  function so that was really helpful in ensuring my text was formatted correctly for the wiggle effect. 
 
 On top of that, some of my images were really big but I found that some images I was able to resize them directly, while the last one I had to manually add in the width and height.
+
+# Cool Website: 
+
+I found this website that lets you access radios from around the world and you can also import your own music. I think the UI is pretty sick and it's fun to see so many cool websites!
+
+[https://blazepod.ush.lol/player/](https://blazepod.ush.lol/player/)
