@@ -9,6 +9,6 @@ This week, knowing that html isn't like CSS where you make things pretty, I real
 
 ## Things I learned / points of interest: 
 
-When I first tried to copy my wiggle text directly, it would just be a block of "wiggle wiggle wiggle", but then I found a function called "preformatted text" or "<pre>"  function so that was really helpful in ensuring my text was formatted correctly for the wiggle effect. 
+When I first tried to copy my wiggle text directly, it would just be a block of "wiggle wiggle wiggle", but then I found a function called "preformatted text" or "pre"  function so that was really helpful in ensuring my text was formatted correctly for the wiggle effect. 
 
 On top of that, some of my images were really big but I found that some images I was able to resize them directly, while the last one I had to manually add in the width and height.
