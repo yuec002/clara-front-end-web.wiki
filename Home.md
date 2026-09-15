@@ -13,7 +13,7 @@ When I first tried to copy my wiggle text directly, it would just be a block of 
 
 On top of that, some of my images were really big but I found that some images I was able to resize them directly, while the last one I had to manually add in the width and height.
 
-# Cool Website: 
+## Cool Website: 
 
 I found this website that lets you access radios from around the world and you can also import your own music. I think the UI is pretty sick and it's fun to see so many cool websites!
 
