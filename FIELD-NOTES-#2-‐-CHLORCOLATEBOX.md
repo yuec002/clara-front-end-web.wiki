@@ -5,6 +5,6 @@ COVER:
 
 
 
-<img width="3024" height="4032" alt="IMG_5837" src="https://github.com/user-attachments/assets/1eee9ef9-fec8-415f-bb87-4647d1af0166" />
-<img width="3024" height="4032" alt="IMG_5838" src="https://github.com/user-attachments/assets/149beca6-aa56-4fc4-ac03-801bfce03b0a" />
-<img width="3024" height="2452" alt="IMG_5839" src="https://github.com/user-attachments/assets/7298b7a0-faeb-4b07-aff3-2e319083c8ee" />
+<img width="1000" height="1000" alt="IMG_5837" src="https://github.com/user-attachments/assets/1eee9ef9-fec8-415f-bb87-4647d1af0166" />
+<img width="1000" height="1000" alt="IMG_5838" src="https://github.com/user-attachments/assets/149beca6-aa56-4fc4-ac03-801bfce03b0a" />
+<img width="1000" height="1000" alt="IMG_5839" src="https://github.com/user-attachments/assets/7298b7a0-faeb-4b07-aff3-2e319083c8ee" />
