@@ -13,3 +13,14 @@ It's a relatively simple structure, but the multiple variations of chocolates is
 <img width="500" height="500" alt="IMG_5837" src="https://github.com/user-attachments/assets/1eee9ef9-fec8-415f-bb87-4647d1af0166" />
 <img width="500" height="500" alt="IMG_5838" src="https://github.com/user-attachments/assets/149beca6-aa56-4fc4-ac03-801bfce03b0a" />
 <img width="500" height="500" alt="IMG_5839" src="https://github.com/user-attachments/assets/7298b7a0-faeb-4b07-aff3-2e319083c8ee" />
+
+## PART 2: User testing
+
+I had Emma user test my website, and she found it very intuitive. I on purpose made it so that the users couldn't see the chocolate behind the number and added a non-chocolate option and she said it made her curious. I think my intent was conveyed! Seems like when you break the continous pattern on things it works well!
+
+## PART 3: Interesting Navigation System. 
+
+[https://emoticonhub.com/](https://emoticonhub.com/)
+
+It's nothing too technical, but I love the way they assort the emoticons into expressions and you can navigate based on mood. I think it's a really good navigation system and its ease of directly being able to copy paste it! 
+
