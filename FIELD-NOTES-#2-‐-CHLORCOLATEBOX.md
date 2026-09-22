@@ -1,6 +1,5 @@
-[P5 LINK](https://editor.p5js.org/cy2992/sketches/k5zTH26LS)
+[P5 LINK](https://editor.p5js.org/cy2992/sketches/k5zTH26LS)COVER: 
 
-COVER: 
 <img width="646" height="630" alt="Screenshot 2026-09-22 at 2 34 43 PM" src="https://github.com/user-attachments/assets/3d1eaf5e-4647-449a-8857-3a61a0c882d9" />
 
 
