@@ -19,5 +19,7 @@ I'm currently still configuring it to Github, but here are the p5 versions tempo
 [fairytale](https://editor.p5js.org/cy2992/sketches/gSsOJD2ve)
 [murder mystery](https://editor.p5js.org/cy2992/sketches/k0nio9y-X)
 
+UPDATE: committed fairytale: [[https://github.com/yuec002/clara-front-end-web/tree/main/Fairytale%20Object_2026_09_29_18_58_16%202](https://github.com/yuec002/clara-front-end-web/tree/main/Fairytale%20Object_2026_09_29_18_58_16%202)
+
 ## PART 4: Cool Website. 
 [sandbox](https://neal.fun/sandboxels/),it's got a very retro styling, but it's very cool.
