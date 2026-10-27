@@ -16,4 +16,4 @@ Next Steps
 
 I would like to experiment with randomized popup messages, additional animations, and more interactive surprises. I could also explore ways to make the experience more accessible and refine the layout across different screen sizes.
 
-LINK TO PROJECT HERE
+[LINK TO PROJECT](https://github.com/yuec002/clara-front-end-web/tree/main/week7)
