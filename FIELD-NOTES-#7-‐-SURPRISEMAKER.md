@@ -5,7 +5,7 @@ Another thing I learned is the importance of balancing creativity with usability
 
 ## EXERCISE THIS WEEK: SURPRISE MAKER 
 <img width="1059" height="670" alt="Screenshot 2026-10-27 at 4 40 54 PM" src="https://github.com/user-attachments/assets/825ed7df-a64e-4579-a413-b9f8346d3060" />
-## [SCREEN RECORDING DEMO LINK](https://drive.google.com/file/d/1EBKBD5FNo3PqY8cxRAdRjCTmR2E9xnDU/view?usp=drive_link)
+[SCREEN RECORDING DEMO LINK](https://drive.google.com/file/d/1EBKBD5FNo3PqY8cxRAdRjCTmR2E9xnDU/view?usp=drive_link)
 Reflection
 
 This project helped me understand how HTML, CSS, and JavaScript serve different purposes while working together to create an interactive experience. I learned that JavaScript can manipulate existing HTML elements and CSS properties in response to user actions, allowing a static webpage to become dynamic.
