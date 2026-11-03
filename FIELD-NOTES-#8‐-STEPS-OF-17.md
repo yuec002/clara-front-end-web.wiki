@@ -13,4 +13,4 @@ I think one of the bigger challenges was getting all the interactions to work pr
 
 Overall, I enjoyed taking a pretty simple concept and turning it into something interactive. As we continue exploring JavaScript, I hope to get more comfortable with using arrays, functions, and event listeners to create projects like this. Next, I want to have someone try the project and see if there are any parts of the interaction that could be improved.
 
-**GitHub repository:** [Add link]
+**GitHub repository:** [(https://github.com/yuec002/clara-front-end-web/tree/main/week_8)]
