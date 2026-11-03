@@ -12,5 +12,4 @@ One of the things I spent time on was figuring out how to generate the dominoes 
 I think one of the bigger challenges was getting all the interactions to work properly. I initially had some trouble with the sorting and flipping functions, since I wanted the dominoes to actually rearrange themselves on the page rather than just change their values. It also took some trial and error to get the dots to display in the correct positions.
 
 Overall, I enjoyed taking a pretty simple concept and turning it into something interactive. As we continue exploring JavaScript, I hope to get more comfortable with using arrays, functions, and event listeners to create projects like this. Next, I want to have someone try the project and see if there are any parts of the interaction that could be improved.
-
-**GitHub repository:** [(https://github.com/yuec002/clara-front-end-web/tree/main/week_8)]
+[LINK TO GITHUB REPO](https://github.com/yuec002/clara-front-end-web/tree/main/week_8)
