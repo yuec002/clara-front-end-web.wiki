@@ -3,6 +3,9 @@
 
 ### 01. CSV Experiment: NYC After Hours
 
+<img width="1496" height="633" alt="Screenshot 2026-11-24 at 5 27 46 PM" src="https://github.com/user-attachments/assets/3ab6dba4-a995-42a4-a2b4-fc5dc422f730" />
+
+
 For this week's experiment, I wanted to revisit the idea of working with New York City data, but keep the project relatively simple and focus on practicing the JavaScript concepts from class.
 
 I created **NYC After Hours**, a small data visualization exploring what New Yorkers submit 311 complaints about. Instead of using a manually written array like the class example, I used a CSV dataset containing NYC 311 service requests.
@@ -69,3 +72,5 @@ Some of the technologies I want to explore include:
 - How can I make the visual identity feel cohesive while still leaving room for experimentation?
 
 At this stage, I'm leaning toward developing my portfolio because it would be something I can continue using beyond this class. However, I also want to leave enough room for creative experimentation so the final result feels like a designed experience rather than just another portfolio template.
+<img width="613" height="232" alt="Screenshot 2026-11-24 at 5 25 30 PM" src="https://github.com/user-attachments/assets/6c29c974-6caf-4738-9a19-988dc3bd69b8" />
+
