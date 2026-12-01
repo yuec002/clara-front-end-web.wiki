@@ -6,4 +6,4 @@ I also want to use three.js and blender to model some form of suitcase and decid
 
 As for the technical aspect, I do think I may need some help from AI especially with integrating three.js, but for the site architecture and structure, I want to mockup the website in raw html first, and see what I can do to add to it.
 
-Here is my Final proposal slidedeck: [link](https://docs.google.com/presentation/d/1lq8sUc5fklLfQpmfMGjeG1uS7cygZ-yP/edit?usp=sharing&ouid=110896579417784810193&rtpof=true&sd=true)
+Here is my Final proposal slidedeck: [link](https://docs.google.com/presentation/d/1bL-jX8SFLTQX_XAZ28pTDkUov-TDgafoS_VTjG0hrEM/edit?usp=sharing)
