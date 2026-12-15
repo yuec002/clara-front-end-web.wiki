@@ -1,0 +1,23 @@
+# A Final Field Note
+
+Looking back on this semester, I think one of the biggest things I've learned is that designing for the web is not just about making something look good or presenting information. It's also about creating an experience and thinking about how people navigate, interact with, and interpret what they're seeing.
+
+My final portfolio project was probably where I experienced this the most. I initially approached it as a website that would simply showcase my work, but as I explored different directions, I started thinking about how the portfolio itself could communicate something about me as a designer. Rather than relying on a conventional grid of projects or a standard landing page, I began experimenting with the idea of an object archive: a collection of objects that could represent different aspects of my creative identity.
+
+This idea went through several iterations. I explored different environments, compositions, and ways of presenting my work before eventually landing on a suitcase as the central element of the experience. I wanted the suitcase to feel like a collection of things I had gathered along the way, with each object representing a different part of my creative identity. Along the way, I had to think about more than just visual appearance. What objects belonged in the suitcase? What could each one represent? How could they function as entry points into my projects rather than just decorative elements? For example, objects like a key and a mirror began to take on meanings related to discovery, access, reflection, and perspective.
+
+**Figma explorations and screenshots:** 
+<img width="702" height="640" alt="Screenshot 2026-12-15 at 1 25 16 PM" src="https://github.com/user-attachments/assets/ca5e955d-d3aa-459d-873c-24653e861070" />
+
+
+A particularly interesting part of the process was figuring out how to balance conceptual thinking with usability. I wanted the website to feel playful and exploratory, but I also didn't want the experience to become so abstract that visitors couldn't understand how to navigate it. This meant constantly questioning my decisions, testing different compositions, and reconsidering how the objects could communicate their purpose. Some directions that initially seemed visually interesting didn't necessarily translate into successful interactive experiences, which pushed me to reconsider how design decisions could serve both the concept and the user.
+
+Beyond the final project, this semester also helped me understand where my interests lie within the broader field of web development. While I enjoyed learning how websites are built and experimenting with code, I found myself particularly drawn to the design side of the process. I'm not necessarily someone who sees themselves becoming a developer, but I love the possibilities that frontend development opens up for designers. Being able to take a visual idea and bring it to life through layout, motion, interaction, and code made me realize how closely design and frontend development can be integrated. I especially enjoy the space where something that starts as a visual or conceptual idea becomes an actual experience that someone can interact with.
+
+I also found myself becoming more comfortable with iteration and not knowing exactly what the final outcome would look like from the beginning. Some of my most useful discoveries came from trying things that didn't work, changing directions, or realizing that a visual decision needed a stronger reason behind it. I began to see the process of making as a way of thinking rather than simply executing an idea I had already figured out.
+
+More broadly, this semester changed how I think about the web as a creative medium. I used to think of websites primarily as places to display content, but now I see them as spaces that can hold narratives, create unexpected connections, and invite participation. Interaction doesn't have to be complicated to be meaningful. Even small decisions about movement, arrangement, and navigation can influence how someone experiences a piece of work.
+
+Moving forward, I want to continue exploring the intersection of design and technology, particularly how familiar objects, playful interactions, and unconventional interfaces can become ways of telling stories. I'm especially interested in exploring the design space within frontend development and finding more ways to translate visual ideas into interactive experiences.
+
+**Final website:** [link here](https://clara-yue-portfolio.vercel.app/) 
